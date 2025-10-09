@@ -1,0 +1,453 @@
+
+  [
+    {
+    "image": "https://picsum.photos/seed/app1/400/300",
+    "title": "TaskMaster Pro",
+    "companyName": "ZenTech Ltd",
+    "id": 1,
+    "description": "TaskMaster Pro is your ultimate productivity companion designed to simplify your workflow. With powerful task management tools, customizable reminders, and seamless integration across devices, it helps you stay organized and focused throughout your day. Whether you're managing a personal to-do list or leading a large project team, TaskMaster Pro provides detailed progress tracking, smart prioritization, and insightful analytics to improve time management and efficiency. Say goodbye to missed deadlines and disorganized schedules — TaskMaster Pro keeps everything under control, in one place.",
+    "size": 45,
+    "reviews": 1245,
+    "ratingAvg": 4.6,
+    "downloads": 56,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 62 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 718 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app2/400/300",
+    "title": "FitTrack",
+    "companyName": "MoveWell Inc",
+    "id": 2,
+    "description": "FitTrack is a modern fitness tracker built for people who want to take charge of their health. The app combines step counting, calorie tracking, heart rate monitoring, and workout analytics into a single intuitive interface. With personalized fitness goals, AI-driven recommendations, and detailed weekly reports, FitTrack ensures you stay on top of your progress. You can connect with friends, join community challenges, and sync your data with popular smartwatches. Whether you're a beginner or a fitness enthusiast, FitTrack motivates you to move smarter and live healthier.",
+    "size": 80,
+    "reviews": 2140,
+    "ratingAvg": 4.2,
+    "downloads": 11,
+    "ratings": [
+      { "name": "1 star", "count": 132 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 410 },
+      { "name": "4 star", "count": 720 },
+      { "name": "5 star", "count": 678 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app3/400/300",
+    "title": "BudgetBuddy",
+    "companyName": "FinanceFox",
+    "id": 3,
+    "description": "BudgetBuddy is a smart budgeting and expense management tool built to help users achieve financial freedom. It automatically tracks your income and expenses, categorizes transactions, and provides visual insights into your spending habits. With advanced forecasting tools and customizable goals, BudgetBuddy empowers you to plan ahead, avoid overspending, and save more each month. It also supports multiple currencies, secure cloud sync, and integration with major banks, ensuring your financial data is always accurate and protected. Perfect for individuals, freelancers, and small business owners alike.",
+    "size": 52,
+    "reviews": 980,
+    "ratingAvg": 4.8,
+    "downloads": 89,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 32 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 190 },
+      { "name": "5 star", "count": 688 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app4/400/300",
+    "title": "PhotoPlus",
+    "companyName": "PixelWave Studios",
+    "id": 4,
+    "description": "PhotoPlus offers a professional-grade photo editing experience for both amateurs and experts. It comes loaded with powerful features such as AI-based background removal, tone adjustment, filters, effects, and an intuitive layer system. Users can edit in real time, manage color balance, and even design stunning collages directly from their mobile devices. PhotoPlus also provides cloud sync, making it easy to continue editing across platforms. Whether you're enhancing portraits, landscapes, or product photos, PhotoPlus turns every image into a masterpiece effortlessly.",
+    "size": 120,
+    "reviews": 6750,
+    "ratingAvg": 4.4,
+    "downloads": 30,
+    "ratings": [
+      { "name": "1 star", "count": 340 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 3510 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app5/400/300",
+    "title": "NoteNest",
+    "companyName": "CloudHive",
+    "id": 5,
+    "description": "NoteNest is a beautifully designed note-taking app that combines simplicity with power. Capture ideas instantly, organize your notes into folders, and sync them securely across all your devices. With support for handwriting, audio recording, and image attachments, NoteNest adapts to your preferred note-taking style. The app’s clean interface, smart search, and cloud backup ensure that your thoughts are never lost. From meeting notes and study materials to personal journals, NoteNest keeps your digital workspace neat and efficient.",
+    "size": 60,
+    "reviews": 1540,
+    "ratingAvg": 4.7,
+    "downloads": 94,
+    "ratings": [
+      { "name": "1 star", "count": 48 },
+      { "name": "2 star", "count": 75 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 887 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app6/400/300",
+    "title": "TravelEase",
+    "companyName": "GlobeSoft",
+    "id": 6,
+    "description": "TravelEase simplifies every aspect of your travel experience. From booking flights and hotels to building custom itineraries, the app ensures that planning your next trip is effortless and enjoyable. You can explore destinations, compare prices, read authentic reviews, and receive personalized recommendations based on your travel history. Offline maps, local guides, and emergency support make TravelEase a must-have for frequent travelers. Whether you're traveling for business or leisure, TravelEase helps you make the most of every journey.",
+    "size": 95,
+    "reviews": 2330,
+    "ratingAvg": 4.3,
+    "downloads": 14,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 750 },
+      { "name": "5 star", "count": 930 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app7/400/300",
+    "title": "EduLearn",
+    "companyName": "SmartMind Labs",
+    "id": 7,
+    "description": "EduLearn transforms education through interactive digital learning. The app offers live classes, recorded lectures, and practice exercises for students of all ages. With adaptive learning algorithms, EduLearn personalizes lessons to match each student’s pace and understanding. Teachers can manage classes, track performance, and assign homework in real time. EduLearn also supports quizzes, progress reports, and collaborative study groups. Whether you’re preparing for exams or learning a new skill, EduLearn brings quality education to your fingertips.",
+    "size": 110,
+    "reviews": 3150,
+    "ratingAvg": 4.5,
+    "downloads": 17,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 370 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1550 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app8/400/300",
+    "title": "Weatherly",
+    "companyName": "SkyVision Co.",
+    "id": 8,
+    "description": "Weatherly provides precise and up-to-date weather forecasts for any location worldwide. Featuring real-time radar maps, storm alerts, and hourly predictions, the app helps you plan your day with confidence. Weatherly uses advanced meteorological data to deliver accurate temperature, humidity, and wind speed readings. You can also customize the interface with widgets and themes to match your style. From travelers to outdoor enthusiasts, Weatherly is the perfect app for staying informed and prepared for any weather condition.",
+    "size": 35,
+    "reviews": 1840,
+    "ratingAvg": 4.1,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 510 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app9/400/300",
+    "title": "HealthSync",
+    "companyName": "WellCore Labs",
+    "id": 9,
+    "description": "HealthSync connects all your health data from wearables, fitness trackers, and medical apps into a single easy-to-use dashboard. It helps you understand trends in your activity, heart rate, sleep, and nutrition. You can share detailed reports with doctors and family members for better health insights. Built with privacy in mind, HealthSync ensures your data remains safe while giving you total control over your wellbeing.",
+    "size": 72,
+    "reviews": 2670,
+    "ratingAvg": 4.5,
+    "downloads": 15,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 820 },
+      { "name": "5 star", "count": 1280 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app10/400/300",
+    "title": "ShopSmart",
+    "companyName": "Dealify",
+    "id": 10,
+    "description": "ShopSmart helps you discover amazing online deals and track product prices across hundreds of e-commerce stores. With smart notifications, it alerts you whenever your favorite products drop in price. Built-in comparison tools, coupon integrations, and user reviews make ShopSmart an essential companion for online shoppers who love saving money and time.",
+    "size": 65,
+    "reviews": 3120,
+    "ratingAvg": 4.3,
+    "downloads": 21 ,
+    "ratings": [
+      { "name": "1 star", "count": 160 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1440 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app11/400/300",
+    "title": "MindZen",
+    "companyName": "PeaceMind Studios",
+    "id": 11,
+    "description": "MindZen is a guided meditation and mindfulness app created to help you reduce stress, improve focus, and find calm in your daily life. Featuring breathing exercises, sleep sounds, and goal-based meditation paths, it caters to both beginners and advanced users. MindZen’s progress tracking and habit reminders encourage you to build a consistent mental wellness routine.",
+    "size": 50,
+    "reviews": 2840,
+    "ratingAvg": 4.8,
+    "downloads": 19,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 190 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1870 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app12/400/300",
+    "title": "Foodify",
+    "companyName": "TasteHub",
+    "id": 12,
+    "description": "Foodify is your go-to app for discovering restaurants, reading reviews, and ordering delicious meals near you. From street food to fine dining, the app curates recommendations based on your preferences and previous orders. Foodify also includes delivery tracking, loyalty rewards, and table reservation features for the ultimate dining experience.",
+    "size": 85,
+    "reviews": 5120,
+    "ratingAvg": 4.4,
+    "downloads": 34,
+    "ratings": [
+      { "name": "1 star", "count": 230 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 590 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 2820 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app13/400/300",
+    "title": "CryptoPulse",
+    "companyName": "BlockSoft",
+    "id": 13,
+    "description": "CryptoPulse is a real-time cryptocurrency tracking app that delivers instant updates on market trends, prices, and news. It includes advanced charting tools, watchlists, and AI-powered predictions to help investors make informed decisions. Stay ahead of the crypto market with live alerts and detailed portfolio analysis powered by CryptoPulse.",
+    "size": 98,
+    "reviews": 4200,
+    "ratingAvg": 4.6,
+    "downloads": 26,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2500 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app14/400/300",
+    "title": "EcoTrack",
+    "companyName": "GreenEra Tech",
+    "id": 14,
+    "description": "EcoTrack is an environmental impact tracker designed to help you live a more sustainable lifestyle. It monitors your carbon footprint, energy usage, and travel patterns while suggesting eco-friendly alternatives. Participate in global challenges and earn badges for contributing to a cleaner planet. EcoTrack empowers small steps toward big environmental change.",
+    "size": 55,
+    "reviews": 1900,
+    "ratingAvg": 4.5,
+    "downloads": 87,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 970 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app15/400/300",
+    "title": "LearnCode",
+    "companyName": "TechLearn Academy",
+    "id": 15,
+    "description": "LearnCode helps you master programming languages interactively through hands-on challenges, lessons, and real projects. With built-in compilers, quizzes, and progress tracking, it’s an ideal app for beginners and developers alike. Learn Python, JavaScript, HTML, CSS, and more — anytime, anywhere — with LearnCode’s structured learning paths.",
+    "size": 120,
+    "reviews": 5100,
+    "ratingAvg": 4.7,
+    "downloads": 32,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 410 },
+      { "name": "4 star", "count": 950 },
+      { "name": "5 star", "count": 3390 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app16/400/300",
+    "title": "QuickScan",
+    "companyName": "DocVision",
+    "id": 16,
+    "description": "QuickScan transforms your phone into a portable document scanner. Scan receipts, forms, notes, and more with crystal-clear quality. The app automatically detects edges, adjusts lighting, and allows export in multiple formats such as PDF and JPG. With QuickScan’s OCR technology, you can even extract text from images for instant editing and sharing.",
+    "size": 65,
+    "reviews": 2300,
+    "ratingAvg": 4.4,
+    "downloads": 14,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 950 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app17/400/300",
+    "title": "GameBox",
+    "companyName": "PlayHub",
+    "id": 17,
+    "description": "GameBox is an all-in-one hub for discovering, downloading, and reviewing the latest mobile games. It includes personalized recommendations, trending charts, and gameplay videos. You can connect with friends, share reviews, and earn rewards for testing new games. GameBox keeps gamers entertained with daily updates and exclusive content.",
+    "size": 90,
+    "reviews": 3800,
+    "ratingAvg": 4.3,
+    "downloads": 25,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 240 },
+      { "name": "3 star", "count": 410 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2050 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app18/400/300",
+    "title": "ReadMore",
+    "companyName": "BookBridge",
+    "id": 18,
+    "description": "ReadMore is a digital reading app that connects you with thousands of books, audiobooks, and magazines. With adjustable fonts, night mode, and personalized recommendations, it’s perfect for readers of all ages. Sync your library across devices and track your reading progress. ReadMore transforms your reading experience into a habit you’ll love.",
+    "size": 70,
+    "reviews": 2760,
+    "ratingAvg": 4.6,
+    "downloads": 13,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1570 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app19/400/300",
+    "title": "ChefMate",
+    "companyName": "KitchenCore",
+    "id": 19,
+    "description": "ChefMate helps you cook like a pro with step-by-step recipes, meal planning, and grocery lists. Whether you’re a beginner or an expert chef, the app recommends recipes based on ingredients you have at home. With video tutorials and nutrition details, ChefMate makes home cooking easier, healthier, and more fun.",
+    "size": 80,
+    "reviews": 1950,
+    "ratingAvg": 4.5,
+    "downloads": 94,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 520 },
+      { "name": "5 star", "count": 1000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app20/400/300",
+    "title": "MusicWave",
+    "companyName": "SoundSphere",
+    "id": 20,
+    "description": "MusicWave lets you stream, download, and share your favorite music anytime. With curated playlists, radio stations, and offline playback, it delivers an immersive audio experience. Discover new artists, follow trends, and enjoy lossless audio quality. MusicWave redefines how you experience music on your device.",
+    "size": 95,
+    "reviews": 5280,
+    "ratingAvg": 4.4,
+    "downloads": 36,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 270 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 3100 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app21/400/300",
+    "title": "PetCare",
+    "companyName": "HappyTails",
+    "id": 21,
+    "description": "PetCare is an all-in-one solution for pet owners. It helps you track vaccinations, vet visits, feeding schedules, and more. The app also connects you with nearby veterinarians, pet stores, and grooming services. PetCare ensures your furry friends receive the care and love they deserve.",
+    "size": 60,
+    "reviews": 1780,
+    "ratingAvg": 4.6,
+    "downloads": 95,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 900 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app22/400/300",
+    "title": "SecureVault",
+    "companyName": "DataShield Systems",
+    "id": 22,
+    "description": "SecureVault protects your passwords, documents, and private files with bank-grade encryption. With biometric authentication and automatic cloud backups, your sensitive data remains accessible only to you. It’s the perfect digital safe for anyone who values privacy and peace of mind.",
+    "size": 40,
+    "reviews": 3120,
+    "ratingAvg": 4.8,
+    "downloads": 18,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 190 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 2240 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app23/400/300",
+    "title": "SleepTime",
+    "companyName": "DreamWare",
+    "id": 23,
+    "description": "SleepTime improves your sleep quality with smart alarms, sleep tracking, and relaxing soundscapes. The app uses motion detection and sound analysis to monitor sleep patterns and provide daily insights. Wake up refreshed every morning with SleepTime’s intelligent alarm system that adjusts to your sleep cycle.",
+    "size": 75,
+    "reviews": 2490,
+    "ratingAvg": 4.5,
+    "downloads": 11,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 270 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1380 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app24/400/300",
+    "title": "RideGo",
+    "companyName": "TransLink",
+    "id": 24,
+    "description": "RideGo simplifies your daily commute with real-time ride booking and fare estimation. Choose between taxis, bikes, or carpool options and track your ride live. The app also offers cashless payments, safety features, and driver ratings for a smooth and secure travel experience.",
+    "size": 88,
+    "reviews": 4310,
+    "ratingAvg": 4.4,
+    "downloads": 29,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 480 },
+      { "name": "4 star", "count": 970 },
+      { "name": "5 star", "count": 2370 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app25/400/300",
+    "title": "NewsPulse",
+    "companyName": "InfoStream Media",
+    "id": 25,
+    "description": "NewsPulse brings breaking news, trending stories, and in-depth analysis from reliable sources around the world. Customize your feed by topics like technology, sports, or finance, and get notifications for updates that matter most to you. Stay informed and ahead of the curve with NewsPulse.",
+    "size": 78,
+    "reviews": 3920,
+    "ratingAvg": 4.2,
+    "downloads": 24,
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 490 },
+      { "name": "4 star", "count": 870 },
+      { "name": "5 star", "count": 2150 }
+    ]
+  }]
+ 

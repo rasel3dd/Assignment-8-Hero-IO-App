@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://picsum.photos/seed/app1/400/300",
+    "title": "TaskMaster Pro",
+    "companyName": "ZenTech Ltd",
+    "id": 1,
+    "description": "TaskMaster Pro is your ultimate productivity companion designed to simplify your workflow. With powerful task management tools, customizable reminders, and seamless integration across devices, it helps you stay organized and focused throughout your day. Whether you're managing a personal to-do list or leading a large project team, TaskMaster Pro provides detailed progress tracking, smart prioritization, and insightful analytics to improve time management and efficiency. Say goodbye to missed deadlines and disorganized schedules — TaskMaster Pro keeps everything under control, in one place.",
+    "size": 45,
+    "reviews": 1245,
+    "ratingAvg": 4.6,
+    "downloads": 56,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 62 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 718 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app2/400/300",
+    "title": "FitTrack",
+    "companyName": "MoveWell Inc",
+    "id": 2,
+    "description": "FitTrack is a modern fitness tracker built for people who want to take charge of their health. The app combines step counting, calorie tracking, heart rate monitoring, and workout analytics into a single intuitive interface. With personalized fitness goals, AI-driven recommendations, and detailed weekly reports, FitTrack ensures you stay on top of your progress. You can connect with friends, join community challenges, and sync your data with popular smartwatches. Whether you're a beginner or a fitness enthusiast, FitTrack motivates you to move smarter and live healthier.",
+    "size": 80,
+    "reviews": 2140,
+    "ratingAvg": 4.2,
+    "downloads": 11,
+    "ratings": [
+      { "name": "1 star", "count": 132 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 410 },
+      { "name": "4 star", "count": 720 },
+      { "name": "5 star", "count": 678 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app3/400/300",
+    "title": "BudgetBuddy",
+    "companyName": "FinanceFox",
+    "id": 3,
+    "description": "BudgetBuddy is a smart budgeting and expense management tool built to help users achieve financial freedom. It automatically tracks your income and expenses, categorizes transactions, and provides visual insights into your spending habits. With advanced forecasting tools and customizable goals, BudgetBuddy empowers you to plan ahead, avoid overspending, and save more each month. It also supports multiple currencies, secure cloud sync, and integration with major banks, ensuring your financial data is always accurate and protected. Perfect for individuals, freelancers, and small business owners alike.",
+    "size": 52,
+    "reviews": 980,
+    "ratingAvg": 4.8,
+    "downloads": 89,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 32 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 190 },
+      { "name": "5 star", "count": 688 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app4/400/300",
+    "title": "PhotoPlus",
+    "companyName": "PixelWave Studios",
+    "id": 4,
+    "description": "PhotoPlus offers a professional-grade photo editing experience for both amateurs and experts. It comes loaded with powerful features such as AI-based background removal, tone adjustment, filters, effects, and an intuitive layer system. Users can edit in real time, manage color balance, and even design stunning collages directly from their mobile devices. PhotoPlus also provides cloud sync, making it easy to continue editing across platforms. Whether you're enhancing portraits, landscapes, or product photos, PhotoPlus turns every image into a masterpiece effortlessly.",
+    "size": 120,
+    "reviews": 6750,
+    "ratingAvg": 4.4,
+    "downloads": 30,
+    "ratings": [
+      { "name": "1 star", "count": 340 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 3510 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app5/400/300",
+    "title": "NoteNest",
+    "companyName": "CloudHive",
+    "id": 5,
+    "description": "NoteNest is a beautifully designed note-taking app that combines simplicity with power. Capture ideas instantly, organize your notes into folders, and sync them securely across all your devices. With support for handwriting, audio recording, and image attachments, NoteNest adapts to your preferred note-taking style. The app’s clean interface, smart search, and cloud backup ensure that your thoughts are never lost. From meeting notes and study materials to personal journals, NoteNest keeps your digital workspace neat and efficient.",
+    "size": 60,
+    "reviews": 1540,
+    "ratingAvg": 4.7,
+    "downloads": 94,
+    "ratings": [
+      { "name": "1 star", "count": 48 },
+      { "name": "2 star", "count": 75 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 887 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app6/400/300",
+    "title": "TravelEase",
+    "companyName": "GlobeSoft",
+    "id": 6,
+    "description": "TravelEase simplifies every aspect of your travel experience. From booking flights and hotels to building custom itineraries, the app ensures that planning your next trip is effortless and enjoyable. You can explore destinations, compare prices, read authentic reviews, and receive personalized recommendations based on your travel history. Offline maps, local guides, and emergency support make TravelEase a must-have for frequent travelers. Whether you're traveling for business or leisure, TravelEase helps you make the most of every journey.",
+    "size": 95,
+    "reviews": 2330,
+    "ratingAvg": 4.3,
+    "downloads": 14,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 750 },
+      { "name": "5 star", "count": 930 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app7/400/300",
+    "title": "EduLearn",
+    "companyName": "SmartMind Labs",
+    "id": 7,
+    "description": "EduLearn transforms education through interactive digital learning. The app offers live classes, recorded lectures, and practice exercises for students of all ages. With adaptive learning algorithms, EduLearn personalizes lessons to match each student’s pace and understanding. Teachers can manage classes, track performance, and assign homework in real time. EduLearn also supports quizzes, progress reports, and collaborative study groups. Whether you’re preparing for exams or learning a new skill, EduLearn brings quality education to your fingertips.",
+    "size": 110,
+    "reviews": 3150,
+    "ratingAvg": 4.5,
+    "downloads": 17,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 370 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1550 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app8/400/300",
+    "title": "Weatherly",
+    "companyName": "SkyVision Co.",
+    "id": 8,
+    "description": "Weatherly provides precise and up-to-date weather forecasts for any location worldwide. Featuring real-time radar maps, storm alerts, and hourly predictions, the app helps you plan your day with confidence. Weatherly uses advanced meteorological data to deliver accurate temperature, humidity, and wind speed readings. You can also customize the interface with widgets and themes to match your style. From travelers to outdoor enthusiasts, Weatherly is the perfect app for staying informed and prepared for any weather condition.",
+    "size": 35,
+    "reviews": 1840,
+    "ratingAvg": 4.1,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 510 },
+      { "name": "5 star", "count": 500 }
+    ]
+  }
+]

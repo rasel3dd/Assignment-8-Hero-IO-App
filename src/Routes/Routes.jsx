@@ -3,6 +3,7 @@ import { createBrowserRouter } from "react-router";
 import Root from '../Root/Root';
 import ErrorPage from '../Component/ErrorPage';
 import Home from '../Component/Home';
+import AllApps from '../Component/AllApps';
 
 
 export const router = createBrowserRouter([
@@ -13,8 +14,14 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
+        loader: ()=>fetch('/home.json'),
         path: "/",
-        Component: Home
+        Component: Home,
+      },
+      {
+        
+        path: "/Apps",
+        Component: AllApps,
       }
     ]
   },
