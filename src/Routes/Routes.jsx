@@ -4,6 +4,7 @@ import Root from '../Root/Root';
 import ErrorPage from '../Component/ErrorPage';
 import Home from '../Component/Home';
 import AllApps from '../Component/AllApps';
+import About from '../Component/About';
 
 
 export const router = createBrowserRouter([
@@ -22,6 +23,14 @@ export const router = createBrowserRouter([
         
         path: "/Apps",
         Component: AllApps,
+      },
+      {
+        path: '/About/:id',
+        loader: async () => {
+  const res = await fetch('/all.json');
+  return res.json();
+},
+        Component: About
       }
     ]
   },

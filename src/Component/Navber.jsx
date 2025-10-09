@@ -37,7 +37,7 @@ const Navber = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn"><FaGithub /> Contribute</a>
+    <a href="https://github.com/dashboard" className='btn  btn-primary'><FaGithub /> Contribute</a>
   </div>
 </div>
     );

@@ -15,8 +15,8 @@ const Banner = () => {
                      experiences that truly make an impact.</p>
             </div>
             <div className='flex justify-center items-center gap-6 mt-4'>
-                <button className='btn flex font-bold'><FaGooglePlay /> Google Play</button>
-                <button className='btn flex font-bold'><FaAppStoreIos /> App Store</button>
+                <a href="https://play.google.com/store/games?hl=en" className='btn btn-primary'><FaGooglePlay /> Google Play</a>
+                <a href="https://apps.apple.com/" className='btn btn-primary'><FaAppStoreIos /> App Store</a>
             </div>
             <div className=' max-w-3xl mx-auto mt-7'>
                 <img src={bannerImg} alt="" />

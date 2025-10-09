@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { IoMdDownload } from "react-icons/io";
 import { FaStar } from "react-icons/fa";
+import { Link } from 'react-router';
 const AllApps = () => {
     const [allApps, setAllApps] = useState([]);
     const [searchApp, setSearchApp] = useState('');
@@ -29,6 +30,7 @@ const AllApps = () => {
   [searchApp, allApps]);
 
     return (
+      
       <div className='bg-gray-200'>
         <div className='text-center py-6 '>
           <h1 className='text-3xl font-bold'>Our All Applications</h1>
@@ -58,8 +60,14 @@ const AllApps = () => {
           </div>
         </div>
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 p-8  gap-3'>
-          {filterApp.length > 0 ?
+          {loading ? (
+          <div className="flex justify-center items-center col-span-full py-20">
+            <div className="w-12 h-12 border-4 border-gray-400 border-t-blue-500 rounded-full animate-spin"></div>
+          </div>):
+          
+          filterApp.length > 0 ?
            (filterApp.map((app) => (
+            <Link to={`/About/${app.id}`}>
             <div
             key={app.id}
             className="bg-base-100 w-[300px] shadow-sm">
@@ -77,6 +85,7 @@ const AllApps = () => {
                   <button className="btn "><FaStar /> {app.ratingAvg}</button>
                 </div>
           </div>
+            </Link>
               
             
            ))) :(
@@ -85,6 +94,7 @@ const AllApps = () => {
           </p>)}
         </div>
         </div>
+      
     );
 };
 
