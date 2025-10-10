@@ -7,7 +7,7 @@ const Navber = () => {
   const links = <>
   <Link to='/'><li className='m-2'>Home</li></Link>
   <Link to='/Apps'><li className='m-2'>Apps</li></Link>
-  <li className='m-2'>Installation</li>
+  <Link to='/Install'><li className='m-2'>Installation</li></Link>
   </>
   
     return (

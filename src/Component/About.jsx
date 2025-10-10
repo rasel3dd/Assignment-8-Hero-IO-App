@@ -4,18 +4,28 @@ import downImg from '../Image/icon-downloads.png';
 import starImg from '../Image/icon-ratings.png';
 import reviewImg from '../Image/icon-review.png';
 import { ToastContainer, toast } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
+
 
 const About = () => {
     const {id} = useParams();
     const appId = parseInt(id);
     const card = useLoaderData();
     const singleCard = card.find(app => app.id === appId);
-   const {image, title, companyName, downloads, ratingAvg, reviews, size} = singleCard;
-   const [installed, setInstalled] = useState(false);
+   const {image, title, companyName, downloads, ratingAvg, reviews, size, description} = singleCard;
+   const [installed, setInstalled] = useState(() => {
+    const installApp = JSON.parse (localStorage.getItem('installApp')) || [] ;
+    return installApp.some(app => app.id === appId);
+   });
    const handleInstall = () => {
+    const installApp =JSON.parse(localStorage.getItem ('installApp')) || [];
+    if (!installApp.some(app => app.id === appId)) {
+        installApp.push(singleCard);
+        localStorage.setItem('installApp', JSON.stringify(installApp));
+        toast.success(`${title} Installed Successfully!`);
+    } else{
+        toast.info(`${title} is already installed.`);
+    }
     setInstalled(true);
-    toast.success(`${title} Installed Successfully!`);
    };
 
 
@@ -51,8 +61,13 @@ const About = () => {
                 <button
                 onClick={handleInstall} 
                 disabled={installed}
-                className='btn bg-green-300 text-3xl font-bold p-8'>{installed ? 'Installed' : `Install Now ({size} MB)`}</button>
+                className='btn bg-green-300 text-3xl font-bold p-8'>{installed ? 'Installed' : `Install Now (${size} MB)`}</button>
             </div>
+           </div>
+           <div><h1>Rechart</h1></div>
+           <div className='px-8 space-y-5'>
+            <h1 className='text-2xl font-semibold'>Description</h1>
+            <p>{description}</p>
            </div>
            <ToastContainer />
         </div>

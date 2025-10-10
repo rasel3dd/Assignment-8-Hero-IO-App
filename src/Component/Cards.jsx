@@ -6,8 +6,8 @@ import { Link } from 'react-router';
 const Cards = ({data}) => {
     
     return (
-        <div>
-            <div className='text-center bg-gray-200 pt-8'>
+        <div className='bg-gray-200'>
+            <div className='text-center  pt-8'>
                 <h1 className='text-4xl font-bold'>Trending Apps</h1>
                 <p className='text-gray-600'>Explore All Trending Apps on the Market developed by us</p>
             </div>
@@ -19,8 +19,8 @@ const Cards = ({data}) => {
 
             </div>
             </Suspense>
-            <div className='text-center'>
-                <Link to='/Apps'><button className='btn'>Show All</button></Link>
+            <div className='text-center pb-5'>
+                <Link to='/Apps'><button className='btn btn-primary '>Show All</button></Link>
             </div>
         </div>
     );

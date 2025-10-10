@@ -5,6 +5,7 @@ import ErrorPage from '../Component/ErrorPage';
 import Home from '../Component/Home';
 import AllApps from '../Component/AllApps';
 import About from '../Component/About';
+import Installed from '../Component/Installed';
 
 
 export const router = createBrowserRouter([
@@ -30,7 +31,11 @@ export const router = createBrowserRouter([
   const res = await fetch('/all.json');
   return res.json();
 },
-        Component: About
+        Component: About,
+      },
+      {
+        path: "/Install",
+        Component: Installed
       }
     ]
   },
