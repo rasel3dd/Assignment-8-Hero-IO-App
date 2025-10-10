@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { IoMdDownload } from "react-icons/io";
 import { FaStar } from "react-icons/fa";
 import { Link } from 'react-router';
+import errorAppI from '../Image/App-Error.png'
 const AllApps = () => {
     const [allApps, setAllApps] = useState([]);
     const [searchApp, setSearchApp] = useState('');
@@ -31,7 +32,7 @@ const AllApps = () => {
 
     return (
       
-      <div className='bg-gray-200'>
+      <div className='bg-gray-200 '>
         <div className='text-center py-6 '>
           <h1 className='text-3xl font-bold'>Our All Applications</h1>
           <p className='text-gray-500'>Explore All Apps on the Market developed by us. We code for Millions</p>
@@ -89,9 +90,13 @@ const AllApps = () => {
               
             
            ))) :(
-            <p className='text-center text-gray-500 col-span-full text-lg font-medium'>
-            No App Found
-          </p>)}
+            <div className='flex flex-col justify-center items-center  text-center space-y-4'>
+                    <img src={errorAppI} alt="" />
+                     <h1 className='text-3xl font-bold text-gray-700'>OPPS!! APP NOT FOUND</h1>
+                    <p className='text-gray-500'>The App you are requesting is not found on our system.  please try another apps</p>
+                     
+                  </div>
+            )};
         </div>
         </div>
       

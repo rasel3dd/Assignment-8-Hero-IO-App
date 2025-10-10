@@ -37,8 +37,8 @@ const Installed = () => {
     return (
       <div className='flex flex-col justify-center items-center h-screen text-center space-y-4'>
         <img src={errorAppI} alt="" />
-         <h1 className='text-3xl font-bold text-gray-700'>OPPS!! APP NOT FOUND</h1>
-        <p className='text-gray-500'>The App you are requesting is not found on our system.  please try another apps</p>
+         <h1 className='text-3xl font-bold text-gray-700'>OPPS!! APP NOT INSTALLED</h1>
+        
         <Link to='/Apps'> <button className='btn btn-primary'>Go Apps</button></Link>
       </div>
     );
